@@ -1,0 +1,1 @@
+Some algorithmic art we may make could be a design of squares or shapes with colors mixed to look good together, with a design tested to look nice with the array of shapes created. I might also experiment with the different types of algorithmic art we will be creating, to get a different idea of other designs and patterns I could create if I choose to. 
